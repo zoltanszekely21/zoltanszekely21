@@ -1,59 +1,58 @@
-<h1 align="left" id="readme-title">:wave: Hello there! My name is Zoltan.</h1> 
-<h3 align="left">Working as a Full-time Senior DevOps Engineer, interested in Machine Learning, Finance/Quant & Software Engineering.</h3>
 
-### 👨‍💻 More About Me:
+# Zoltan Szekely
 
-- 🔭 I’m currently working on various projects. 
-- 🌱 I’m currently improving my Python and PyTorch skills. 
-- 👯 I’m looking to collaborate on interesting and meaningful projects.
-- 👨🏻‍💻 Feel free to add me on [LinkedIn](https://www.linkedin.com/in/zoltan-ioan-szekely/)
+**Lead DevOps Engineer | Cloud Architecture | Platform Engineering | AI & MLOps**
 
+[LinkedIn](https://www.linkedin.com/in/zoltan-ioan-szekely/)
 
-### 🔨 Languages and Tools:
+## About
 
-<a href="https://www.python.org" target="_blank"><img align="left" src="/assets/python.svg" alt="Python" height="46px"/> </a> 
+Lead DevOps Engineer at NTT DATA and former Azure Cloud Engineer at Microsoft, with 5+ years of cloud engineering experience.
 
-<a href="https://www.java.com" target="_blank"><img align="left" alt="Java" height ="42px" src="/assets/java.png"> </a>
+Focused on enterprise cloud architecture, platform engineering, infrastructure automation and AI/ML infrastructure, with a particular interest in distributed systems, quantitative finance and financial technology.
 
-<a href="https://pytorch.org/" target="_blank"><img align="left" src="/assets/pytorch.svg" alt="PyTorch" height="46px"/> </a> 
+## Reference Architecture Portfolio
 
-<a href="https://nodejs.org" target="_blank"><img align="left" alt="Node.js" height ="42px" src="/assets/nodejs.svg"> </a>
+Independent, production-oriented reference architectures exploring cloud engineering, distributed systems and AI/ML infrastructure in financial services.
 
-<a href="https://www.postgresql.org/" target="_blank"><img align="left" src="/assets/Postgresql.svg" alt="PostgreSQL" height="42px"/> </a> 
+| Project | Cloud | Focus |
+|---|---|---|
+| [ML Fraud Detection Platform](https://github.com/zoltanszekely21/ml-fraud-platform) | Azure | MLOps, model serving, drift detection and GenAI-assisted investigations |
+| Quant Risk Analytics Platform | Azure | Distributed risk computation, Monte Carlo simulation and portfolio analytics |
+| Capital Markets Event Processing Platform | Azure | Kafka streaming, trade surveillance and real-time anomaly detection |
+| [ClearStream Platform](https://github.com/zoltanszekely21/clearstream-platform) | AWS | Post-trade clearing, event-driven microservices and regulated infrastructure |
+| [Primary Markets DevOps Platform](https://github.com/zoltanszekely21/primary-markets-devops-platform) | AWS | Infrastructure automation, CI/CD and operational resilience |
 
-<a href="https://git-scm.com/" target="_blank"><img align="left" src="/assets/git-scm.svg" alt="Git" height="42px"/> </a> 
+## Technology Stack
 
-<a href="https://code.visualstudio.com/" target="_blank"><img align="left" src="/assets/vscode.svg" alt="Visual Studio Code" height="40px"/> </a> 
+| Domain | Technologies |
+|---|---|
+| Cloud | Microsoft Azure, AWS, Google Cloud |
+| Infrastructure | Terraform, Bicep, Kubernetes, Docker, Helm, Linux |
+| DevOps | Azure DevOps, GitHub Actions, GitLab CI/CD, Jenkins, Git |
+| Programming & Automation | Python, PowerShell, Bash, Java, SQL |
+| AI & MLOps | PyTorch, MLflow, KServe, Ray, Azure OpenAI |
+| Data & Streaming | Kafka, PostgreSQL, Redis |
+| Observability & Security | Datadog, Prometheus, Grafana, HashiCorp Vault |
 
-<a href="https://www.microsoft.com/en-us/windows-server" target="_blank"><img align="left" src="/assets/windows.svg" alt="Windows" height="42px"/> </a> 
+## Academic & Research Interests
 
-<a href="https://www.linux.org/" target="_blank"><img align="left" src="/assets/linux.svg" alt="Linux" height="44px"/> </a>
+Artificial Intelligence · Deep Learning · MLOps · Deep Reinforcement Learning · Distributed Systems · Quantitative Finance
 
-<a href="https://www.docker.com/" target="_blank"><img align="left" src="/assets/docker.svg" alt="Docker" height="40px"/> </a>
+Previous academic work includes end-to-end MLOps pipelines and deep reinforcement learning research for autonomous UAV search-and-rescue applications.
 
-<a href="https://kubernetes.io/" target="_blank"><img align="left" alt="Kubernetes" height ="39px"  src="/assets/k8.svg"> </a>
+## Education
 
-<a href="https://azure.microsoft.com/en-us/" target="_blank"><img align="left" src="/assets/Azure2021.svg" alt="Microsoft Azure" height="38px"/> </a>
+- **Executive Leadership Programme** — University of Oxford - Saïd Business School
+- **MSc Artificial Intelligence** — University Politehnica of Bucharest - only 1 year
+- **BSc Computer Science** — Transilvania University of Brasov
+- **BSc International Hotel Business Management** — Manchester Metropolitan University, Minor in Financial Management
 
-<a href="https://cloud.google.com/" target="_blank"><img align="left" src="/assets/gcp.svg" alt="Google Cloud Platform" height="38px"/> </a>  <br/>
+## Certifications
 
-<br>
-
-### 💻 Certifications:
-
-<a href="https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals/" target="_blank"><img align="left" src="/assets/az-900.png" alt="Azure" height="98px"/> </a> 
-<a href="https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals/" target="_blank"><img align="left" src="/assets/ai-900.png" alt="Azure" height="98px"/> </a> 
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-
-
+<p>
+  <img src="./assets/az-900.png" alt="Azure Fundamentals" height="90" />
+  &nbsp;
+  <img src="./assets/ai-900.png" alt="Azure AI Fundamentals" height="90" />
+</p>
 
