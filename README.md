@@ -18,7 +18,7 @@ Independent, production-oriented reference architectures exploring cloud enginee
 | Project | Cloud | Focus |
 |---|---|---|
 | [ML Fraud Detection Platform](https://github.com/zoltanszekely21/ml-fraud-platform) | Azure | MLOps, model serving, drift detection and GenAI-assisted investigations |
-| Quant Risk Analytics Platform | Azure | Distributed risk computation, Monte Carlo simulation and portfolio analytics |
+| [Quant Risk Analytics Platform](https://github.com/zoltanszekely21/quant-risk-analytics-platform) | Azure | Distributed risk computation, Monte Carlo simulation and portfolio analytics |
 | Capital Markets Event Processing Platform | Azure | Kafka streaming, trade surveillance and real-time anomaly detection |
 | [ClearStream Platform](https://github.com/zoltanszekely21/clearstream-platform) | AWS | Post-trade clearing, event-driven microservices and regulated infrastructure |
 | [Primary Markets DevOps Platform](https://github.com/zoltanszekely21/primary-markets-devops-platform) | AWS | Infrastructure automation, CI/CD and operational resilience |
