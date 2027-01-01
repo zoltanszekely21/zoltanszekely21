@@ -46,7 +46,7 @@ Previous academic work includes end-to-end MLOps pipelines and deep reinforcemen
 - **Executive Leadership Programme** — University of Oxford - Saïd Business School
 - **MSc Artificial Intelligence** — University Politehnica of Bucharest - only 1 year
 - **BSc Computer Science** — Transilvania University of Brasov
-- **BSc International Hotel Business Management** — Manchester Metropolitan University, Minor in Financial Management
+- **BA (Hons) International Business Management** — Manchester Metropolitan University, Minor in Financial Management
 
 ## Certifications
 
